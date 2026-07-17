@@ -39,7 +39,6 @@ body {
     font-size: 2rem;
     font-weight: 700;
     text-decoration: none;
-    color: black;
     letter-spacing: -0.5px;
 }
 
@@ -52,12 +51,12 @@ body {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 2rem;
+    gap: 2rem;    
 }
 
 .nav-links a {
     text-decoration: none;
-    color: black;
+    color: #4f46e5;
     font-size: 1.5rem;
     font-weight: 500;
     letter-spacing: -0.5px;
@@ -117,13 +116,14 @@ body {
 }
 
 .hello {
-    color: #4f46e5;
+    color: orange;
+    font-size: 32px;
 }
 
 .home-content h3 span {
-    color: orange;
+    color: #4f46e5;
     display: block;
-    font-size: 3.5rem;
+    font-size: 32px;
     margin-top: 0.5rem;
 }
 
@@ -225,7 +225,7 @@ body {
 
     padding: 0.75rem 2rem;
     background: #ffffff;
-    color: #4f46e5;
+    color: black;
     border-radius: 99px;
     font-weight: 700;
     border: 2px solid grey;
@@ -233,8 +233,17 @@ body {
     text-decoration: none;
     transition: all 0.3s ease;
     letter-spacing: 0.02em; 
+    background: white;
+    border-color: #000;       
 
 }
+
+.resume-dwn-button:hover {
+    background: grey;
+    box-shadow: 0 4px 12px black(0, 0, 0, 0.15);
+    transform: translateY(-8px);
+}
+
 
 .about {
     display: flex;
@@ -403,7 +412,7 @@ body {
 .project-title {
     font-size: 1.4rem;
     font-weight: 700;
-    color: #111827;
+    color: orange;
     margin-bottom: 0.75rem;
 
 }
